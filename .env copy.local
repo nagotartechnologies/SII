@@ -1,0 +1,17 @@
+# Tu API Key de SimpleAPI (https://www.simpleapi.cl)
+SIMPLEAPI_KEY=7152-N430-6392-6422-4285
+
+# Base de SimpleAPI
+SIMPLEAPI_BASE=https://api.simpleapi.cl
+
+# Ambiente: 0 = certificacion, 1 = produccion (segun SimpleAPI)
+SIMPLEAPI_AMBIENTE=0
+
+# Datos del emisor (los que ya cargaste en SimpleAPI dashboard)
+EMISOR_RUT=76000000-0
+EMISOR_RAZON_SOCIAL=Empresa Demo SpA
+EMISOR_GIRO=Servicios de software
+EMISOR_DIRECCION=Av. Siempre Viva 123
+EMISOR_COMUNA=Santiago
+EMISOR_CIUDAD=Santiago
+EMISOR_ACTECO=620200
